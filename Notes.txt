@@ -1,0 +1,31 @@
+
+Higher Order Function that execpt function as a parameter or return function ;
+
+Pure function does not make changes to anything outside the function
+
+Impure function makes changes to the outside DECLARED variable.
+
+Closure  A function that return a function and the function return uses the variable of parent function.
+
+IIFE Immediately invoked function expression
+
+(function init(){
+    console.log("Initialised);
+})();
+
+Use case ->to use private variable we  
+(function (){
+    let score=0;
+    return {
+        getScore: function (){
+           console.log(score); 
+        },
+    setScore: function (val){
+        score=val;
+    },
+};
+   
+})();
+Hoisting :
+for function statement we get output 
+for function express we donot it throws
